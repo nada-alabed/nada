@@ -1,0 +1,115 @@
+
+body {
+  background-color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: right;
+}
+
+header {
+  background-color: rgb(10, 7, 64);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1, header h2 {
+  margin: 5px;
+}
+
+nav {
+  background-color: rgb(224, 214, 214);
+  padding: 10px;
+  text-align: center;
+
+}
+.main-nav{
+
+display: flex;
+flex-direction: row-reverse;
+gap: 200px;
+
+
+
+}
+nav a {
+  display: inline-block;
+  margin: 0 20px 0 0;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 20px 0;
+}
+
+.news-item {
+  display: flex;
+
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  flex-direction: row-reverse;
+}
+
+.news-image img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.news-content {
+  flex-grow: 1;
+}
+
+.news-content p {
+  font-size: 20px;
+  margin: 0;
+  color: black;
+}
+a{
+font-size: 20px;
+text-decoration: none;
+
+
+}
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    input, button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    form h2 {
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        width: 70%;
+
+        padding: 30px;
+    }
+
+    input, button {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    form h2 {
+        font-size: 22px;
+    }
+}
